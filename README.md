@@ -1,75 +1,60 @@
 <!-- README.md -->
+<p align="center">
+  <img src="logo.png" alt="Snapchat Chat Bulk Delete logo" width="150">
+</p>
 
-# 👻 Snapchat Chat Bulk Delete (TypeScript Version)
+<h1 align="center">👻 Snapchat Chat Bulk Delete</h1>
+
+<p align="center">
+  <strong>Bulk-delete your own Snapchat Web messages in minutes — hover, click, gone.<br>
+  A lightweight TypeScript userscript that automates the clicks Snapchat forgot to.</strong>
+</p>
+
+<p align="center">
+  <a href="https://greasyfork.org/scripts/536981-snapchat-chat-bulk-delete"><img alt="Greasy Fork version" src="https://img.shields.io/greasyfork/v/536981?style=flat-square"></a>
+  <a href="https://greasyfork.org/scripts/536981-snapchat-chat-bulk-delete"><img alt="Greasy Fork installs" src="https://img.shields.io/greasyfork/dt/536981?style=flat-square"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/mathe00/snapchat-chat-bulk-delete-ts?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <strong>🚀 <a href="https://update.greasyfork.org/scripts/536981/Snapchat%20Chat%20Bulk%20Delete.user.js">Install on Greasy Fork</a></strong>
+  ·
+  <a href="https://raw.githubusercontent.com/mathe00/snapchat-chat-bulk-delete-ts/main/dist/snapchat-chat-bulk-delete.user.js">Install from GitHub</a>
+  ·
+  <a href="#quick-start">Quick Start</a>
+</p>
 
 > [!IMPORTANT]
-> **Status (August 2026):** This project is **no longer actively maintained** (not archived though).
+> **Status (August 2026):** This project is **no longer actively maintained** (not archived, though).
 > I don't use Snapchat anymore, so I can't test changes — the script **worked as of my last use**,
 > but newer Snapchat UI updates may break it without me noticing.
 > **Pull requests are open:** fixes and selector updates are very welcome! 🙏
 
-<p align="center">
-  <img src="logo.png" alt="Snapchat Chat Bulk Delete Logo" width="150">
-</p>
-
-## **🧹 Effortlessly bulk delete your Snapchat messages!**
-
-Tired of manually deleting Snapchat messages one by one? This UserScript is your ultimate solution to reclaim your chat history with ease! 🚀 Automate the deletion of **your own** messages on Snapchat Web with a user-friendly interface, configurable options, and a non-intrusive approach.
+> Delete **your own** messages on Snapchat Web, in bulk, without touching a single network request.
+> A TypeScript userscript that simulates the hovers and clicks you'd do by hand —
+> configurable order, speed and themes, auto-scroll, unsave mode, and a counter that
+> tells you how much digital baggage you just dropped.
 
 <p align="center">
-  <strong>🚀 <a href="https://update.greasyfork.org/scripts/536981/Snapchat%20Chat%20Bulk%20Delete.user.js" title="Click to install the UserScript from Greasy Fork">Install the Script Now (from Greasy Fork)!</a> 🚀</strong>
-</p>
-
----
-
-<p align="center">
-  <strong>✨ See it in Action! ✨</strong>
-  <br>
-  Watch a quick demonstration of the script:
-  <br>
   <video controls width="720" src="https://github.com/user-attachments/assets/f14d8935-bd72-48d3-a28b-52d5b0d3302a">
-    Sorry, your browser doesn't support embedded videos, but you can <a href="https://github.com/user-attachments/assets/f14d8935-bd72-48d3-a28b-52d5b0d3302a">download it</a>
+    Your browser doesn't support embedded videos, but you can <a href="example_video_v3.1.5.mp4">download the demo</a>
     and watch it with your favorite video player!
   </video>
-  <br>
-  <em>(If the video doesn't load, you can also <a href="https://github.com/user-attachments/assets/f14d8935-bd72-48d3-a28b-52d5b0d3302a" target="_blank" rel="noopener noreferrer">open it directly</a>.)</em>
 </p>
 
 ---
 
 <a id="tldr"></a>
 
-## TL;DR (Too Long; Didn't Read)
+## TL;DR
 
-- **What is this?** A UserScript to bulk delete **your own** messages on Snapchat Web.
-- **Why?** To save time, enhance privacy, and finally get rid of messages from people who _never_ let them auto-delete 😒.
-- **How?** Simulates user actions (hovers, clicks) – no API hacking.
-- **Install:** [Click here to install from Greasy Fork!](https://update.greasyfork.org/scripts/536981/Snapchat%20Chat%20Bulk%20Delete.user.js) (or see [full installation steps](#installation)).
-- **Cool Features:** Sleek UI ✨, auto-scroll 📜, light/dark themes 🎨, persistent settings 💾, deletion order control, message counter.
-- **Basically:** Automate tedious clicks to clean up your Snapchat chats.
+- **What:** a userscript that bulk-deletes **your own** messages on [Snapchat Web](https://www.snapchat.com/web/).
+- **How:** it simulates hovers and clicks in the page — no API hacking, no network requests, client-side only.
+- **Why:** hundreds of old messages, deleted one by one by hand, is a soul-crushing nightmare. This turns it into one button.
+- **Install:** [Greasy Fork](https://update.greasyfork.org/scripts/536981/Snapchat%20Chat%20Bulk%20Delete.user.js) or the [GitHub build](https://raw.githubusercontent.com/mathe00/snapchat-chat-bulk-delete-ts/main/dist/snapchat-chat-bulk-delete.user.js) — [Quick Start](#quick-start), 3 steps.
+- **Extra:** unsave mode, newest→oldest or oldest→newest, auto-scroll, 5 speed levels, light/dark themes, persistent settings.
 
----
-
-**Table of Contents**
-
-- [TL;DR](#tldr)
-- [📜 Description](#description)
-- [🕵️‍♂️ Why This Script? The Origin Story](#origin-story)
-- [✨ Key Features](#key-features)
-- [🤔 How it Works (Non-Intrusive)](#how-it-works)
-- [🛠️ Installation](#installation)
-- [🚀 Usage](#usage)
-- [⚠️ Important Notes](#important-notes)
-- [🚀 Future Features (Roadmap)](#roadmap)
-- [👨‍💻 For Developers](#for-developers)
-  - [Project Structure](#project-structure)
-  - [Building from Source](#building-from-source)
-- [🤝 Contributing](#contributing)
-- [💖 Support the Project](#support-the-project)
-- [⭐ Show Your Support](#support-star)
-- [👨‍💻 A Note from the Author (Kind Of)](#author-note)
-- [📜 License](#license)
-- [⚖️ Disclaimer](#disclaimer)
+**On this page:** [Description](#description) · [Key Features](#key-features) · [Why This Script](#why-this-script) · [How It Works](#how-it-works) · [Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Known Limitations](#known-limitations) · [Roadmap](#roadmap) · [For Developers](#for-developers) · [Contributing](#contributing) · [License](#license)
 
 ---
 
@@ -77,233 +62,216 @@ Tired of manually deleting Snapchat messages one by one? This UserScript is your
 
 ## 📜 Description
 
-**Snapchat Chat Bulk Delete (TypeScript Version)** is an advanced UserScript for Snapchat Web ([www.snapchat.com/web](https://www.snapchat.com/web/)) designed to help you efficiently bulk delete **your own** chat messages. This script operates by **simulating normal user interactions** (like mouse hovers and clicks) on the Snapchat Web interface. It **does not interfere with network requests** or use any private APIs. Think of it as a helpful macro to automate a repetitive task that is otherwise tedious to perform manually.
+Automate the deletion of your own chat messages on Snapchat Web ([www.snapchat.com/web](https://www.snapchat.com/web/)) with a friendly control panel, instead of hunting the tiny delete icon hundreds of times. The script programmatically performs the exact actions you could do manually — hovering a message to reveal its options, clicking **Delete**, confirming — and never interferes with network requests or private APIs. Think of it as a patient macro for a job Snapchat's native interface doesn't offer in bulk.
 
-The primary goal is to provide a user-friendly way to manage your chat history and remove sensitive data, a process that Snapchat's native interface does not easily facilitate for bulk actions. This is a TypeScript rewrite of the original JavaScript UserScript, offering improved maintainability, type safety, and a modular project structure.
-
-<a id="origin-story"></a>
-
-## 🕵️‍♂️ Why This Script? The Origin Story
-
-Privacy is a big deal, right? Ever thought about those Snapchat messages you sent, like, 10 years ago? Yeah, me too. It'd be nice to clean those up, especially since some folks _insist_ on disabling auto-delete after 24 hours and hoarding messages for ages. Seriously, who does that? 😒 It just triggers me! If you're one of those message-hoarders, we're probably not on the same team here. 😉
-
-If you've got hundreds, or even thousands, of messages to delete, doing it manually is a soul-crushing nightmare. I wanted something like the awesome [undiscord](https://github.com/victornpb/undiscord) tool, but for Snapchat. The moment Snapchat Web dropped, this idea sparked. I even remember seeing someone else, somewhere on the vast internet (OpenUserJS, Greasy Fork, Reddit? The post is lost to time, sadly 😩), asking for pretty much the same thing – a bulk delete for Snapchat Web. While I couldn't find that specific original plea, the sentiment is widespread. For instance, among many similar complaints, this [Reddit user back in 2020](https://www.reddit.com/r/jailbreak/comments/fx0z4e/help_snapchat_ways_to_mass_delete/) was already looking for ways to mass delete messages, even considering modified APKs before Snapchat Web was a thing. I really hope that original person, and others like them, stumble upon this project! If that's you, hello!
-
-Let's be real, Snapchat not having this feature natively in 2025 is just... not cool and frankly, quite annoying. So many articles and Reddit threads are filled with people asking how to do this. It's a pain point for many. Now, thanks to this project, there's a solution for Snapchat Web.
-
-My UserScript aims to ease that pain. Currently, it's pretty respectful of Snapchat's setup – less "aggressive" and automated than tools like `undiscord`. You still need to move your mouse over your messages, but once you do, _zap!_ They're gone, without you needing to hunt for the tiny delete icon and confirm. I might explore a more automated version down the line, `undiscord`-style. It feels doable, a bit more challenging, but if I put my mind to it, I'm sure I can get there!
+This is the TypeScript rewrite of the original JavaScript userscript: same mission, better maintainability, type safety, and a modular `src/` layout (see [For Developers](#for-developers)).
 
 <a id="key-features"></a>
 
 ## ✨ Key Features
 
-- 🗑️ **Bulk Message Deletion:** Deletes your own messages from the currently open chat.
-- 🖥️ **User-Friendly Interface:**
-  - Sleek, modern, and minimizable control panel.
-  - Draggable panel to position it anywhere on the screen.
-- ⚙️ **Configurable Deletion Order:**
-  - Delete messages from **Newest to Oldest** (default).
-  - Delete messages from **Oldest to Newest**.
-- 🎯 **Automatic Message Detection:** Identifies user's own messages based on their unique appearance in the chat.
-- 🖱️ **Efficient Deletion Process:** Simulates hovers and clicks to reveal and use the delete option.
-- 💾 **Unsave Mode (Optional):** Toggle it on to unsave your messages instead of deleting them - ideal for cleaning up saved conversations while keeping their content visible.
-- 📜 **Auto-Scroll (Configurable):**
-  - Automatically scrolls up the chat to load older messages when no more messages are found in the current view.
-  - Can be toggled on/off.
-- 🎨 **Theme Options:**
-  - **Auto:** Panel theme automatically matches Snapchat's page theme (Light/Dark).
-  - **Light:** Forces a light theme for the panel.
-  - **Dark:** Forces a dark theme for the panel.
-- 💾 **Persistent Settings:** User preferences (deletion order, auto-scroll, theme, panel position, minimized state, unsave mode) are saved and loaded across sessions.
-- 📊 **Deletion Counter:** Displays the number of messages deleted in the current chat and in total for the session.
-- 🚦 **Status Indicators:** Provides visual feedback for active deletion and auto-scrolling.
+| Feature                    | What you get                                                                                                                                                                                           |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 🗑️ **Bulk deletion**       | Deletes **your own** messages in the currently open chat — hover, click, confirm, repeat, automatically.                                                                                               |
+| ↩️ **Unsave mode**         | Toggle it to unsave your messages instead of deleting them: clean a saved chat while keeping its content visible. (From PR #3 by [@alexpapdi](https://github.com/alexpapdi), with a fallback scanner.) |
+| 🔀 **Deletion order**      | Newest → Oldest (default) or Oldest → Newest, your call.                                                                                                                                               |
+| 📜 **Auto-scroll**         | Scrolls up to load older messages when the current view runs dry. Max 5 attempts per round, fully toggleable.                                                                                          |
+| 🚦 **Speed control**       | Five levels from `slow` (1.5 s interaction delay) to `insane_max` (0 ms), plus optional human-like delays to stay gentle with Snapchat.                                                                |
+| 🎯 **Automatic detection** | Identifies your own messages by their unique DOM fingerprint, with a fallback scanner when the usual markers aren't there.                                                                             |
+| 🎨 **Themes**              | Auto (matches Snapchat's light/dark page), forced Light, or forced Dark — cycle with the 🎨 button.                                                                                                    |
+| 💾 **Persistent settings** | Order, speed, delays, auto-scroll, unsave mode, theme, panel position and minimized state survive across sessions.                                                                                     |
+| 🖥️ **Control panel**       | Sleek, draggable, minimizable panel with START/PAUSE, a ⚙️ settings section, ℹ️ info, and live status indicators.                                                                                      |
+| 📊 **Deletion counter**    | Messages deleted in this chat and in the session, updated as you go.                                                                                                                                   |
+
+<a id="why-this-script"></a>
+
+## 💡 Why This Script?
+
+Privacy is a big deal, right? Ever think about the messages you sent… ten years ago? Some people insist on disabling auto-delete after 24 hours and hoarding chat history forever. 😒 With hundreds — or thousands — of messages to remove, doing it manually is a nightmare, and Snapchat offers no native bulk action. People have been asking for exactly this since at least [2020 on Reddit](https://www.reddit.com/r/jailbreak/comments/fx0z4e/help_snapchat_ways_to_mass_delete/), back when it meant considering modified APKs.
+
+Inspired by the wonderful [undiscord](https://github.com/victornpb/undiscord), this does the same job for Snapchat Web in the least invasive way possible: it drives the real interface, like a very fast, very patient friend who clicks for you. You still hover your mouse over the messages; the script handles the hunting for icons and confirm dialogs.
 
 <a id="how-it-works"></a>
 
-## 🤔 How it Works (Non-Intrusive)
+## ⚙️ How It Works
 
-This script is designed to be as non-intrusive and transparent as possible:
+- **Simulates user actions** — hovers to reveal options, clicks **Delete** (or **Unsave**), confirms. Nothing more exotic than that.
+- **No network manipulation** — it never intercepts, modifies, or sends custom requests to Snapchat's servers.
+- **Client-side only** — everything runs in your browser, on the page you're already logged into.
+- **Only your messages** — your own messages are detected by their specific DOM fingerprint; other people's messages are left alone (unsave mode excepted, by design).
+- **Your data, your clicks** — it automates legitimate actions you're entitled to perform, faster.
 
-- **Simulates User Actions:** It programmatically performs actions you could do manually: hovering over a message to reveal options, then clicking the "Delete" button, and confirming the deletion.
-- **No Network Manipulation:** The script **does not** intercept, modify, or send any custom network requests to Snapchat's servers. All actions are performed through the existing web interface.
-- **Client-Side Only:** All operations occur within your browser.
-- **Time-Saving Utility:** Its purpose is to save you the time and effort of manually clicking "delete" on hundreds or thousands of messages one by one, which is a permitted action.
-- **Data Privacy Focused:** The script helps users exercise their ability to remove their own data and conversations from the platform more efficiently.
+<details>
+<summary><strong>Selector strategy (why it can break)</strong></summary>
 
-Essentially, it automates a series of legitimate clicks that you are entitled to make.
+Message containers, hover targets, the context menu and the delete/unsave buttons are located via CSS selectors and SVG-path fingerprints defined in `src/config.ts` (e.g. the delete button candidate `button.NcaQH`, identified by its SVG path `M9.75 4.624`; unsave by `18.742 4.576`). Snapchat ships obfuscated class names and reshuffles them often — when the UI updates, selectors are the first thing to go stale. That's the known maintenance cost of every DOM-driving userscript, this one included.
+
+</details>
+
+---
 
 <a id="installation"></a>
 
-## 🛠️ Installation
+## 📥 Installation
 
-1.  **Install a UserScript Manager:**
-    - [Tampermonkey](https://www.tampermonkey.net/) (Recommended for Chrome, Edge, Safari, Opera)
-    - [Violentmonkey](https://violentmonkey.github.io/) (Recommended for Firefox, also works on Chrome/Edge)
-2.  **Install the Script:**
-    - **From Greasy Fork (Recommended - Easiest!):**
-      - ➡️ **[Click here to install from Greasy Fork](https://update.greasyfork.org/scripts/536981/Snapchat%20Chat%20Bulk%20Delete.user.js)** ⬅️
-      - Your UserScript manager should prompt you to install.
-      - You can also visit the script's page on [Greasy Fork](https://greasyfork.org/fr/scripts/536981-snapchat-chat-bulk-delete).
-    - **From GitHub (Alternative):**
-      - [Click here to install directly from GitHub](https://github.com/mathe00/snapchat-chat-bulk-delete-ts/raw/main/dist/snapchat-chat-bulk-delete.user.js)
-      - Alternatively, go to the [Releases page](https://github.com/mathe00/snapchat-chat-bulk-delete-ts/releases) and download the `.user.js` file from the latest release.
-    - **From OpenUserJS:**
-      - ⏳ Publication pending. (Currently facing technical difficulties with their icon handling. Will revisit later if the `data:URL` method for the icon doesn't work.)
+**Prerequisites:** a userscript manager in your browser — [Tampermonkey](https://www.tampermonkey.net/) (Chrome, Edge, Safari, Opera) or [Violentmonkey](https://violentmonkey.github.io/) (Firefox, also Chrome/Edge).
+
+1. Install one of the managers above.
+2. Click to install the script:
+   - **Greasy Fork (easiest):** [Install Snapchat Chat Bulk Delete](https://update.greasyfork.org/scripts/536981/Snapchat%20Chat%20Bulk%20Delete.user.js) — the manager will prompt you.
+   - **GitHub (1-click):** [snapchat-chat-bulk-delete.user.js](https://raw.githubusercontent.com/mathe00/snapchat-chat-bulk-delete-ts/main/dist/snapchat-chat-bulk-delete.user.js), or grab the latest build from [Releases](https://github.com/mathe00/snapchat-chat-bulk-delete-ts/releases).
+   - **OpenUserJS:** ⏳ publication pending (icon-handling issues; next attempt with a `data:` URL icon).
+
+The script runs on `https://web.snapchat.com/*` and `https://www.snapchat.com/web/*` only.
+
+<a id="quick-start"></a>
+
+## 🚀 Quick Start
+
+1. Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/), then click **Install on Greasy Fork** above.
+2. Open [Snapchat Web](https://www.snapchat.com/web/), log in, and open the chat you want to clean.
+3. The control panel appears (top-left by default, or wherever you left it) — press **START**. 🎉
 
 <a id="usage"></a>
 
-## 🚀 Usage
+## 🎛️ Usage
 
-1.  Open [Snapchat Web](https://www.snapchat.com/web/) and log in.
-2.  Open the chat from which you want to delete messages.
-3.  The script's control panel should appear on the page (usually top-left by default, or its last saved position).
-4.  **Configure Settings (Optional):**
-    - Click the **Gear icon (⚙️)** to open the settings section.
-    - **Order:** Choose "Newest → Oldest" or "Oldest → Newest".
-    - **Auto-Scroll:** Toggle the switch to enable/disable automatic scrolling to load older messages.
-    - **Unsave Mode:** Toggle the switch to unsave your messages instead of deleting them.
-    - Click the **Palette icon (🎨)** in the header to cycle through panel themes (Auto, Light, Dark).
-5.  **Start Deletion:**
-    - Click the **"START"** button on the panel.
-    - The button will change to "PAUSE", and the script will begin hovering over your messages and clicking the delete option.
-6.  **Pause Deletion:**
-    - Click the **"PAUSE"** button to stop the deletion process.
-7.  **Panel Management:**
-    - **Drag:** Click and drag the top bar of the panel (where the title is) to move it.
-    - **Minimize:** Click the **Close icon (✕)** in the panel header to minimize it to a small button (usually bottom-right). Click the minimized button to restore.
-    - **Information:** Click the **Info icon (ℹ️)** for script details.
+- **Configure (⚙️ gear icon):** deletion order (Newest → Oldest / Oldest → Newest), speed level, human-like delays, auto-scroll on/off, unsave mode on/off.
+- **Theme (🎨 palette icon):** cycles Auto → Light → Dark for the panel.
+- **Start / Pause:** **START** begins the hover-and-delete loop (button becomes **PAUSE**); **PAUSE** stops it.
+- **Panel:** drag it by its title bar, minimize it, or open ℹ️ for script details. Position, theme and minimized state are remembered.
+- **Watch the counter:** it tracks deletions in the current chat and for the session.
 
-<a id="important-notes"></a>
+### Compatibility
 
-## ⚠️ Important Notes
+|              |                                                                 |
+| ------------ | --------------------------------------------------------------- |
+| **Browsers** | Firefox, Chrome, Edge (per the userscript `@compatible` header) |
+| **Managers** | Violentmonkey, Tampermonkey                                     |
+| **Sites**    | `web.snapchat.com`, `www.snapchat.com/web`                      |
+| **Needs**    | Node.js + esbuild only if you build from source (below)         |
 
-- **Snapchat UI Changes:** Snapchat frequently updates its web interface. These updates can break the script if CSS selectors for messages, buttons, or menus change. If the script stops working, it likely needs its selectors updated. Please check for updates or report an issue.
-- **Rate Limiting & Fair Use:** While this script simulates human-like clicks with delays, deleting an extremely large number of messages very rapidly _could_ theoretically trigger Snapchat's automated systems designed to prevent abuse or bot-like activity. The script includes delays to be considerate, but it's always wise to use such tools responsibly. Deleting messages is a permitted action; this script just helps you do it more efficiently for your own data.
-- **Only Your Messages:** This script is designed to identify and delete _your own_ messages. It relies on specific visual cues in the DOM that differentiate your messages from others.
-- **No Guarantees:** This script is provided as-is, without any warranty. Use it at your own risk. The author is not responsible for any unintended consequences.
+<a id="known-limitations"></a>
+
+## ⚠️ Known Limitations
+
+- **Snapchat UI changes break it.** Selectors for messages, menus and buttons go stale when Snapchat redesigns. If it stops working, it almost certainly needs selector updates — PRs very welcome (see [Contributing](#contributing)).
+- **No longer actively maintained.** Since August 2026 the author no longer uses Snapchat and can't test changes; it worked at last use and may silently break on newer UIs (see the status banner at the top).
+- **Rate limiting & fair use.** Deleting an extreme number of messages extremely fast could trip Snapchat's anti-abuse systems. The built-in delays (keep human-like delays on) exist for a reason — use responsibly.
+- **Only your own messages** are deleted (unsave mode targets saved messages as designed). It relies on DOM cues that distinguish your messages from others'.
+- **No guarantees.** Provided as-is, at your own risk, with no warranty.
+
+<details>
+<summary><strong>FAQ</strong></summary>
+
+**The panel never appears.**
+Make sure the script is enabled in your manager and you're on Snapchat Web (`web.snapchat.com` or `www.snapchat.com/web`). Reload the page after installing.
+
+**It stopped working after a Snapchat update.**
+The usual suspect is a selector change (see [Selector strategy](#how-it-works)). Check for a newer build on Greasy Fork/GitHub, or open an issue with your browser/manager versions and console errors.
+
+**Can it delete the other person's messages?**
+No. By design it deletes only messages **you** sent. Unsave mode is the exception: it unsaves saved messages in the chat, whoever sent them.
+
+</details>
+
+---
 
 <a id="roadmap"></a>
 
-## 🚀 Future Features (Roadmap)
+## 🗺️ Roadmap
 
-- 📦 **Publish on UserScript Hosting Sites**:
-  - [x] Publish on [Greasy Fork](https://greasyfork.org/fr/scripts/536981-snapchat-chat-bulk-delete) for easier installation.
-  - [ ] Publish on [OpenUserJS.org](https://openuserjs.org/) for wider availability. (Status: ⏳ Pending - icon issues. Next attempt will be with a `data:URL` for the icon if current 64x64px icon fails.)
-- 🤖 **More Automated Deletion Mode (Undiscord-style)**: Investigate and potentially implement a mode that requires less manual mouse movement, similar to how `undiscord` operates, while still respecting Snapchat's interface.
-- 🛠️ **Refinements & Optimizations**: Continuously improve message detection, deletion speed (within safe limits), and UI responsiveness.
-- 🌍 **Localization**: Add support for more languages in the UI panel if there's demand.
+- [x] Publish on [Greasy Fork](https://greasyfork.org/scripts/536981-snapchat-chat-bulk-delete) for 1-click installs.
+- [ ] Publish on [OpenUserJS.org](https://openuserjs.org/) — ⏳ pending; next attempt with a `data:` URL icon if the 64×64 icon keeps failing.
+- [ ] **Undiscord-style mode:** investigate a more automated mode requiring less manual mouse hovering, while respecting Snapchat's interface.
+- [ ] **Refinements:** continuously improve message detection, safe deletion speed, and UI responsiveness.
+- [ ] **Localization:** more UI languages, if there's demand.
 
 <a id="for-developers"></a>
 
 ## 👨‍💻 For Developers
 
-This project is built with TypeScript and uses `esbuild` for bundling.
+TypeScript source in `src/`, bundled to a single `.user.js` with [esbuild](https://esbuild.github.io/) (`build.mjs` injects the `==UserScript==` header — `@match`, `@grant GM_addStyle/GM_setValue/GM_getValue`, `@run-at document-idle` — plus the base64 logo). Sane local checks are wired in `package.json`: `npm run typecheck`, `npm run lint`, `npm run format:check`.
 
-### Project Structure
-
-```tree
-snapchat-chat-bulk-delete-ts/
-├── dist/                     # Output directory for the built .user.js script
-│   └── snapchat-chat-bulk-delete.user.js
-├── src/                      # TypeScript source files
-│   ├── config.ts             # Configuration, constants, selectors
-│   ├── deleteCounter.ts      # Logic for counting deleted messages
-│   ├── domUtils.ts           # DOM manipulation utilities
-│   ├── gmApi.ts              # Utilities for GM_* functions (e.g., loading logo)
-│   ├── main.ts               # Main entry point, initialization
-│   ├── state.ts              # Global state management and error handling
-│   ├── themeManager.ts       # Panel theme management
-│   ├── types.ts              # TypeScript type definitions
-│   └── ui.ts                 # UI panel creation and management
-├── .gitignore
-├── LICENSE                   # MIT License file
-├── README.md                 # This file
-├── build.mjs                 # esbuild build script
-├── example_video_v3.1.5.mp4  # Demo video file
-├── logo.png                  # Original script logo image file (e.g., 512x512)
-├── logo_64.png               # Resized script logo for UserScript icon (64x64)
-├── package-lock.json         # Exact versions of dependencies
-├── package.json              # Project dependencies and scripts
-└── tsconfig.json             # TypeScript compiler configuration
+```bash
+git clone https://github.com/mathe00/snapchat-chat-bulk-delete-ts.git
+cd snapchat-chat-bulk-delete-ts
+npm install
+npm run build        # one-off build -> dist/snapchat-chat-bulk-delete.user.js
+npm run watch        # rebuild on change
 ```
 
-### Building from Source
+### Repository overview
 
-1.  **Prerequisites:**
-    - [Node.js](https://nodejs.org/) (which includes npm)
-2.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/mathe00/snapchat-chat-bulk-delete-ts.git
-    cd snapchat-chat-bulk-delete-ts
-    ```
-3.  **Install dependencies:**
-    ```bash
-    npm install
-    ```
-4.  **Build the script:**
-    - For a single build:
-      ```bash
-      npm run build
-      ```
-    - To watch for changes and rebuild automatically:
-      `bash
-npm run watch
-`
-      The built UserScript will be located in the `dist/` folder.
+```text
+snapchat-chat-bulk-delete-ts/
+├── dist/                     # Built userscript (what managers install)
+│   └── snapchat-chat-bulk-delete.user.js
+├── src/                      # TypeScript sources
+│   ├── main.ts               # Entry point: init + orchestration
+│   ├── config.ts             # Constants, delays, DOM selectors, storage keys
+│   ├── ui.ts                 # Control panel creation and management
+│   ├── domUtils.ts           # DOM exploration / interaction helpers
+│   ├── deleteCounter.ts      # Deletion counting logic
+│   ├── themeManager.ts       # Panel theme (auto/light/dark)
+│   ├── gmApi.ts              # GM_* wrappers (styles, values, logo)
+│   ├── state.ts              # Global state + error handling
+│   └── types.ts              # TypeScript definitions (Config, …)
+├── build.mjs                 # esbuild bundle + userscript header injection
+├── example_video_v3.1.5.mp4  # Demo video
+├── logo.png / logo_64.png    # Panel logo / userscript icon
+├── package.json              # v3.4.0 · scripts · devDependencies
+├── README.md                 # You are here
+└── LICENSE                   # MIT
+```
 
 <a id="contributing"></a>
 
 ## 🤝 Contributing
 
-Contributions, bug reports, and feature requests are welcome! Please feel free to open an issue or submit a pull request.
+Bug reports, feature requests and especially **selector fixes** are welcome — with the project unmaintained since August 2026, PRs are how it stays alive. 🙏
 
-When reporting issues, please include:
+When reporting an issue, please include:
 
-- Your browser and version.
-- Your UserScript manager (Tampermonkey/Violentmonkey) and version.
-- Steps to reproduce the issue.
-- Any error messages from the browser console (F12 > Console).
+- Browser + version, and your userscript manager (Tampermonkey/Violentmonkey) + version.
+- Steps to reproduce, and any browser console errors (F12 → Console).
 
-<a id="support-the-project"></a>
+<a id="acknowledgments"></a>
 
-## 💖 Support the Project
+## 🙏 Acknowledgments
 
-If you find this script valuable, especially if it saves you the headache of manual deletions or helps you reclaim your digital privacy, please consider showing some love.
-
-Developing and maintaining this, even as a "vibe coded" project, takes time and effort – all provided for free to the community. A small contribution is greatly appreciated and helps fuel future updates and more "vibe coding" sessions!
-
-I currently accept donations through:
-
-**Bitcoin (BTC)**
-`zpub6nL6JpeLNPiK44KpPbBxQc8emSar7ZsbvLf1vbQsYmUAaHNj289i9q2XtE4H5cYLiFCxWSpWP88HBf7F75n34998LDutyHkdzKBJYxyMDoQ`
-
-**Ethereum (ETH) & ERC20 Tokens**
-`0xe0b8007dca71940ab09a2e025f111216f0eb1c4e`
-
-If you have any questions about donations or encounter any issues, please feel free to open a GitHub issue.
-
-<a id="support-star"></a>
+- [@alexpapdi](https://github.com/alexpapdi) — Unsave Mode and the fallback scanner, via PR #3.
+- [undiscord](https://github.com/victornpb/undiscord) by Victor Nogueira — the inspiration that this kind of cleanup should exist on every platform.
 
 ## ⭐ Show Your Support
 
-If you find this script useful, please consider giving it a **star** on GitHub! It helps others discover the project and motivates further development. 😊
+If this saved your sanity (or a few hundred clicks), a ⭐ star helps others find it. Donations are optional cushions, never an obligation:
 
-<a id="author-note"></a>
+<details>
+<summary><strong>💖 Donate (crypto)</strong></summary>
 
-## 👨‍💻 A Note from the Author (Kind Of)
+- **Bitcoin (BTC)** — `zpub6nL6JpeLNPiK44KpPbBxQc8emSar7ZsbvLf1vbQsYmUAaHNj289i9q2XtE4H5cYLiFCxWSpWP88HBf7F75n34998LDutyHkdzKBJYxyMDO`
+- **Ethereum (ETH) & ERC20 Tokens** — `0xe0b8007dca71940ab09a2e025f111216f0eb1c4e`
 
-Quick heads-up: I'm not exactly a pro developer. I navigate by feel and intuition quite a bit, and a lot of my projects on GitHub (including this one) are what you might call "vibe coded." 😅 This means they often come together through experimentation and following the flow, rather than strict plans.
-
-But hey, as long as it works, doesn't introduce security risks, and gets the job done, that's what counts for me, and hopefully for you too! I think the code isn't _too_ messy, so if any actual developers want to jump in and contribute, you're more than welcome!
+</details>
 
 <a id="license"></a>
 
-## 📜 License
+## ⚖️ License
 
-This project is licensed under the **MIT License**. You can find the full license text in the `LICENSE` file at the root of this repository.
+MIT — see the [LICENSE](LICENSE) file. Do whatever you want with it, attribution appreciated.
 
-<a id="disclaimer"></a>
+## 👨‍💻 A Note from the Author
 
-## ⚖️ Disclaimer
+Quick heads-up: I'm not exactly a pro developer. I navigate by feel and intuition quite a bit, and a lot of my projects on GitHub (including this one) are what you might call "vibe coded." 😅 This means they often come together through experimentation and following the flow, rather than strict plans.
 
-This script is an independent project and is not affiliated with, endorsed by, or sponsored by Snap Inc. It is a tool designed to assist users in managing their own data on the platform by automating actions they could perform manually. Use of this script is at your own risk. The developers assume no liability for any actions taken by the script or any consequences thereof.
+But hey, as long as it works, doesn't introduce security risks, and gets the job done, that's what counts for me — and hopefully for you too! I think the code isn't _too_ messy, so if any actual developers want to jump in and contribute, you're more than welcome!
+
+## ⚠️ Disclaimer
+
+This is an independent project, not affiliated with, endorsed by, or sponsored by Snap Inc. Snapchat and the ghost are trademarks of their respective owners. Use at your own risk; the developers assume no liability for any consequences of use.
+
+---
+
+<p align="center"><strong>👻 Hover. Click. Repeat. Gone.</strong><br>
+Delete responsibly. ❤️</p>
