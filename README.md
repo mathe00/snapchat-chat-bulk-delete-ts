@@ -243,6 +243,8 @@ When reporting an issue, please include:
 - [@alexpapdi](https://github.com/alexpapdi) — Unsave Mode and the fallback scanner, via PR #3.
 - [undiscord](https://github.com/victornpb/undiscord) by Victor Nogueira — the inspiration that this kind of cleanup should exist on every platform.
 
+> 💡 **Built with this script — shout-out!** Pheonix ([@ezPheonix](https://github.com/ezPheonix)) wrote in [#4](https://github.com/mathe00/snapchat-chat-bulk-delete-ts/issues/4) that this project helped him build **[Untracit — Digital Control and Privacy](https://chromewebstore.google.com/detail/untracit-%E2%80%94-digital-contro/omnhfhjbfpgmpnnafmcmolahgcaenapi)**, a multi-platform Chrome extension to review and bulk-remove your own messages, chats and activity — free tier included ([untracit.com](https://untracit.com)). Thanks for the kind words, Pheonix — go give it a look! 👻
+
 ## ⭐ Show Your Support
 
 If this saved your sanity (or a few hundred clicks), a ⭐ star helps others find it. Donations are optional cushions, never an obligation:
